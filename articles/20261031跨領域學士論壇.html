@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../Favicon.png" type="image/png">
+    <title>
+論壇分享 | Yu-Ren Chou</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && systemDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+				<a href="../index.html">
+					<img src="../Favicon.png" alt="周宥任 Yu-Ren Chou">
+				</a>
+			</div>
+			
+            <ul class="nav-links">
+                <li><a href="../about.html">關於</a></li>
+                <li><a href="../articles.html">文章</a></li>
+				<li><a href="../project.html">研究</a></li>
+                <li><a href="../resources.html">開源</a></li>
+                <li><button id="theme-toggle">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="article-page-container">
+        <article class="article-post-card">
+    <div class="post-category">論壇分享</div>
+    <h1 class="article-post-title">
+青年百億&跨領域學士論壇分享</h1>
+    
+    <div class="article-post-meta">
+        <span class="post-date">2026.10.31</span>
+        <span class="post-tags">#大學生活</span>
+    </div>
+
+            <div class="article-post-content">
+
+                <p>
+                    剛結束充實的十月！非常榮幸能在 「青年百億海外圓夢基金計畫分享會」 與 「2026 臺灣跨領域學士論壇」 擔任海報發表人。
+                </p>
+				<p>
+					在這兩場活動中，我分享了過去在海外探索與跨領域學習的經驗。從起初的迷茫到逐步建立體系，我將這些養分轉化為視覺與言語，分享給正在這條路上探索的夥伴，對我來說是一件意義非凡的事。
+				</p>
+				<p>	感謝主辦單位的邀請與每一位到場交流的朋友！期待未來能繼續帶著這份跨界視野，在專業領域創造更多可能。🚀
+				</p>
+				
+				<figure class="post-image-container">
+					<img src="../img/青年百億雲嘉南.jpg" alt="青年百億雲嘉南" class="post-content-image">
+					<figcaption>圖 1：青年百億雲嘉南分享會</figcaption>
+				</figure>
+				<figure class="post-image-container">
+					<img src="../img/青年百億雲嘉南2.jpg" alt="青年百億雲嘉南" class="post-content-image">
+					<figcaption>圖 2：青年百億雲嘉南分享會</figcaption>
+				</figure>
+				<figure class="post-image-container">
+					<img src="../img/跨領域論壇.jpg" alt="跨領域學士論壇" class="post-content-image">
+					<figcaption>圖 3：跨領域學士論壇</figcaption>
+				</figure>
+				<figure class="post-image-container">
+					<img src="../img/跨領域論壇2.jpg" alt="跨領域學士論壇" class="post-content-image">
+					<figcaption>圖 4：跨領域學士論壇</figcaption>
+				</figure>
+            </div>
+
+            <footer class="article-post-footer">
+                <a href="../articles.html" class="back-link">
+                    <span class="arrow">←</span> ALL ARTICLES
+                </a>
+            </footer>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-circles">
+                <a href="https://github.com/chouyuren2024" class="circle-icon" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:chouyuren2024@gmail.com" class="circle-icon"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/chouyuren" class="circle-icon" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+            <p class="footer-copyright">&copy; 2025 Yu-Ren Chou. Built with Passion.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" title="Go to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="../script.js"></script>
+</body>
+</html>
